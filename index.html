@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diego Acosta Coden</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f7f7f5;
+      --surface: #ffffff;
+      --text: #1a1a1a;
+      --muted: #666;
+      --accent: #2563eb;
+      --accent-light: #eff6ff;
+      --border: #e5e5e5;
+      --radius: 10px;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 3rem 1.5rem;
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* ── Header ── */
+    header {
+      margin-bottom: 3rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 2rem;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: normal;
+      letter-spacing: -0.5px;
+    }
+
+    header h1 span {
+      color: var(--accent);
+    }
+
+    .tagline {
+      margin-top: 0.5rem;
+      color: var(--muted);
+      font-size: 1rem;
+      font-style: italic;
+    }
+
+    .links {
+      margin-top: 1rem;
+      display: flex;
+      gap: 1.2rem;
+      font-family: monospace;
+      font-size: 0.85rem;
+    }
+
+    .links a {
+      color: var(--muted);
+      text-decoration: none;
+      border-bottom: 1px dashed var(--border);
+      padding-bottom: 1px;
+      transition: color 0.15s;
+    }
+
+    .links a:hover { color: var(--accent); }
+
+    /* ── About ── */
+    .about {
+      margin-bottom: 3rem;
+      line-height: 1.75;
+      color: #333;
+    }
+
+    /* ── Section ── */
+    .section-title {
+      font-family: monospace;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--muted);
+      margin-bottom: 1.2rem;
+    }
+
+    /* ── Post card ── */
+    .posts {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-bottom: 3rem;
+    }
+
+    .post-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.4rem;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      transition: border-color 0.15s, box-shadow 0.15s;
+    }
+
+    .post-card:hover {
+      border-color: var(--accent);
+      box-shadow: 0 2px 12px rgba(37,99,235,0.08);
+    }
+
+    .post-card .post-title {
+      font-size: 1.05rem;
+      font-weight: bold;
+      color: var(--accent);
+      margin-bottom: 0.3rem;
+    }
+
+    .post-card .post-desc {
+      font-size: 0.92rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .post-card .post-meta {
+      margin-top: 0.6rem;
+      font-family: monospace;
+      font-size: 0.75rem;
+      color: #aaa;
+      display: flex;
+      gap: 1rem;
+    }
+
+    .tag {
+      background: var(--accent-light);
+      color: var(--accent);
+      border-radius: 4px;
+      padding: 1px 7px;
+      font-size: 0.72rem;
+      font-family: monospace;
+    }
+
+    /* ── Footer ── */
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+      font-size: 0.8rem;
+      color: #bbb;
+      font-family: monospace;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <h1>Diego <span>Acosta Coden</span></h1>
+      <p class="tagline">Physicist · Signal analysis · Applying modern techniques to real problems</p>
+      <div class="links">
+        <a href="https://github.com/diegoacoexa" target="_blank">github</a>
+        <!-- add more links here: linkedin, email, twitter -->
+      </div>
+    </header>
+
+    <div class="about">
+      <p>
+        I am a physicist working in signal analysis for industry.
+        This site is where I document the application of state-of-the-art
+        techniques to real problems — with interactive visualizations,
+        reproducible notebooks, and clear explanations.
+      </p>
+    </div>
+
+    <p class="section-title">Posts</p>
+
+    <div class="posts">
+
+      <a class="post-card" href="parabola.html">
+        <div class="post-title">Interactive Parabola Explorer</div>
+        <div class="post-desc">
+          A Mathematica-style interactive visualization of f(x) = a(x−h)² + k.
+          Drag the sliders to see how each parameter shapes the curve in real time.
+        </div>
+        <div class="post-meta">
+          <span>2025 · March</span>
+          <span class="tag">interactive</span>
+          <span class="tag">quarto</span>
+          <span class="tag">python</span>
+        </div>
+      </a>
+
+      <!-- Paste more post cards here as you write new posts. Example:
+      <a class="post-card" href="posts/my-next-post.html">
+        <div class="post-title">My Next Post Title</div>
+        <div class="post-desc">Short description of what this post covers.</div>
+        <div class="post-meta">
+          <span>2025 · April</span>
+          <span class="tag">signal-processing</span>
+        </div>
+      </a>
+      -->
+
+    </div>
+
+    <footer>
+      built with HTML + <a href="https://quarto.org" style="color:#aaa;">Quarto</a> · hosted on GitHub Pages
+    </footer>
+
+  </div>
+</body>
+</html>
